@@ -10,9 +10,21 @@ class RoleSeeder extends Seeder
     public function run(): void
     {
         DB::table('roles')->insert([
-            ['name' => 'admin', 'created_at' => now(), 'updated_at' => now()],
-            ['name' => 'buyer', 'created_at' => now(), 'updated_at' => now()],
-            ['name' => 'owner', 'created_at' => now(), 'updated_at' => now()],
+            [
+                'name' => 'admin',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
+            [
+                'name' => 'buyer',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
+            [
+                'name' => 'owner',
+                'created_at' => now(),
+                'updated_at' => now(),
+            ],
         ]);
     }
 }

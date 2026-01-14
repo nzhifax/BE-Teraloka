@@ -16,6 +16,10 @@ return new class extends Migration {
             $table->string('password');
             $table->string('avatar')->nullable();
 
+                $table->foreignId('role_id')
+          ->constrained('roles')
+          ->onDelete('cascade');
+
             $table->timestamps(); // created_at & updated_at
         });
     }

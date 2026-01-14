@@ -20,13 +20,16 @@ Route::post('/register', [AuthController::class, 'register']);
 // ======================
 // AUTHENTICATED ROUTES
 // ======================
+
+    Route::get('/products', [ProductController::class, 'index']);
+
 Route::middleware('auth:sanctum')->group(function () {
 
     // ---------- AUTH ----------
     Route::post('/logout', [AuthController::class, 'logout']);
 
     // ---------- PRODUCTS ----------
-    Route::get('/products', [ProductController::class, 'index']);
+
     Route::post('/products', [ProductController::class, 'store']);
     Route::get('/products/{id}', [ProductController::class, 'show']);
     Route::put('/products/{id}', [ProductController::class, 'update']);
